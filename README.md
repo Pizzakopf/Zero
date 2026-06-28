@@ -87,12 +87,3 @@ def ai_example():
 ```
 
 The function is automatically available to the AI.
-
-## Project Structure
-
-```
-zero/
-├── main.py
-├── requirements.txt
-└── starting.mp3
-```
